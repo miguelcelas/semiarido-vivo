@@ -1,0 +1,22 @@
+[
+  {"name":"Marco Zero Conteúdo","url":"https://marcozero.org","state":"PE","region":"Pernambuco","type":"site","paywall":false},
+  {"name":"Retruco","url":"https://retruco.com.br","state":"PE","region":"Pernambuco","type":"site","paywall":false},
+  {"name":"Coletivo Acauã","url":"https://coletivoacaua.com.br","state":"PE","region":"Pernambuco","type":"site","paywall":false},
+  {"name":"Agência Eco Nordeste","url":"https://agenciaeconordeste.com.br","state":"CE","region":"Ceará","type":"site","paywall":false},
+  {"name":"Agência Saiba Mais","url":"https://saibamais.jor.br","state":"RN","region":"Rio Grande do Norte","type":"site","paywall":false},
+  {"name":"Agência Tatu","url":"https://agenciatatu.com.br","state":"AL","region":"Alagoas","type":"site","paywall":false},
+  {"name":"Mídia Caeté","url":"https://midiacaete.com.br","state":"AL","region":"Alagoas","type":"site","paywall":false},
+  {"name":"Mangue Jornalismo","url":"https://manguejornalismo.org","state":"SE","region":"Sergipe","type":"site","paywall":false},
+  {"name":"Conquista Repórter","url":"https://conquistareporter.com.br","state":"BA","region":"Bahia","type":"site","paywall":false},
+  {"name":"Diário do Sertão","url":"https://diariodosertao.com.br","state":"PB","region":"Paraíba","type":"site","paywall":false},
+  {"name":"TV Quilombo / Rádio Quilombo","url":"https://tvquilombo.com.br","state":"MA","region":"Maranhão","type":"site","paywall":false},
+  {"name":"Rede Cajueira","url":"https://redecajueira.com.br","state":"NE","region":"Nordeste","type":"agregador","paywall":false},
+  {"name":"Mapa Cajueira","url":"https://mapacajueira.com","state":"NE","region":"Nordeste","type":"agregador","paywall":false},
+  {"name":"Mapa da Mídia Independente e Popular de PE","url":"https://mapadamidiape.marcozero.org","state":"PE","region":"Pernambuco","type":"agregador","paywall":false},
+  {"name":"Sudene","url":"https://www.gov.br/sudene/pt-br","state":"NE","region":"Nordeste","type":"oficial","paywall":false},
+  {"name":"INMET","url":"https://portal.inmet.gov.br/noticias","state":"BR","region":"Brasil","type":"oficial","paywall":false},
+  {"name":"Dados Abertos Brasil","url":"https://dados.gov.br/home","state":"BR","region":"Brasil","type":"dados","paywall":false},
+  {"name":"Articulação Semiárido Brasileiro","url":"https://www.asabrasil.org.br","state":"NE","region":"Semiárido","type":"oficial","paywall":false},
+  {"name":"IRPAA","url":"https://irpaa.org","state":"BA","region":"Bahia","type":"oficial","paywall":false},
+  {"name":"UVA","url":"https://www.uvanet.br","state":"CE","region":"Ceará","type":"universidade","paywall":false}
+]
