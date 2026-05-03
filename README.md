@@ -64,3 +64,11 @@ O arquivo `.github/workflows/daily-collect.yml` roda a coleta todos os dias às 
 
 - Redes sociais sem site estável exigem APIs, embed manual ou coleta autorizada. A Central Popular de Comunicação ficou fora da coleta automática inicial por não ter site próprio estável.
 - Paywall é controlado por fonte no cadastro. Caso uma fonte tenha apenas parte do conteúdo fechado, marque manualmente ao revisar.
+
+
+## Para adicionar nova fonte
+```text
+git add .
+git commit -m "Atualização de fontes"
+git push
+```
